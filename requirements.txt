@@ -4,4 +4,5 @@ matplotlib==3.7.1
 seaborn==0.13.0
 scikit-learn==1.2.2
 shap==0.46.0
-alepython==0.1.0
+alibi
+alepython @ git+https://github.com/MaximeJumelle/ALEPython.git@dev
